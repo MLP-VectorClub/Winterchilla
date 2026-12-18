@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8318a0f60b43a4c21577538f64c2d12e",
+    "content-hash": "a52dfcf31c3a1beb5c62b3331276d0f1",
     "packages": [
         {
             "name": "airmanbzh/php-html-generator",
@@ -11864,7 +11864,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.5",
+        "php": "^8.5.14",
         "ext-curl": "*",
         "ext-dom": "*",
         "ext-gd": "*",
